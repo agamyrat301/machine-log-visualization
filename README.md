@@ -45,4 +45,15 @@ For the shift:
 - v3: Mean=1.0752, Std=0.0118, Range=0.4621
 - v4: Mean=0.2683, Std=0.0019, Range=0.0833
 
-The machine appears stable with low variability in v2 and v4, moderate in v3.# machine-log-visualization
+The machine appears stable with low variability in v2 and v4, moderate in v3.
+
+## Visualizations
+
+### Time Series
+
+![Time series of v2, v3, v4](time_series.png)
+
+### Histograms
+
+![Histogram of v2, v3, v4](histograms.png)
+
